@@ -1,0 +1,31 @@
+:root {
+  /* Core Color System */
+  --bg-primary: #100905;
+  --bg-secondary: #1b100b;
+  --chocolate-brown: #32180f;
+  --espresso: #24130d;
+  --gold-champagne: #c9a46a;
+  --gold-soft: #e4c99a;
+  --warm-ivory: #f4ebdd;
+  --text-muted: #a99a89;
+
+  /* Derived Surfaces & Borders */
+  --glass-dark: rgba(16, 9, 5, 0.78);
+  --glass-card: rgba(27, 16, 11, 0.72);
+  --border-gold-subtle: rgba(201, 164, 106, 0.18);
+  --border-gold-strong: rgba(201, 164, 106, 0.48);
+  --border-ivory-subtle: rgba(244, 235, 221, 0.1);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --section-py: clamp(5rem, 11vh, 9.5rem);
+
+  /* Easings */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.4, 0, 0.2, 1);
+}
